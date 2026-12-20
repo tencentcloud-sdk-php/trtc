@@ -13,7 +13,7 @@
         }
     ],
     "require": {
-        "tencentcloud/common": ">=3.0.1724"
+        "tencentcloud/common": ">=3.0.1725"
     },
     "autoload": {
         "psr-4": {
